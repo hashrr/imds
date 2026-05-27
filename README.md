@@ -2,6 +2,10 @@
 
 ![](assets/IMDS.png)
 
+
+> [!CAUTION]
+> This is not an official AWS project and not endorsed by AWS. This is just a tool I have built for my convenience at my spare time and published for anyone who frequently interacts with IMDS.
+
 ## USAGE
 ```
 $ imds -h
